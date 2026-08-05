@@ -1,0 +1,9 @@
+langgraph>=0.2.60
+langchain-core>=0.3.30
+langchain-openai>=0.2.14
+requests>=2.31.0
+python-dotenv>=1.0.1
+
+# web UI (python server.py) — not needed for the CLI
+fastapi>=0.115
+uvicorn>=0.30

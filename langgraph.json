@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "pubmed_faq_agent": "./agent/graph.py:_default_graph"
+  },
+  "env": ".env"
+}

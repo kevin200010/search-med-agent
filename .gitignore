@@ -1,0 +1,40 @@
+# --- Secrets -----------------------------------------------------------------
+# .env holds OPENAI_API_KEY. .env.example is committed as the template and must
+# never carry a real key.
+.env
+.env.*
+!.env.example
+
+# --- Python ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Virtual environments ----------------------------------------------------
+.venv/
+venv/
+env/
+
+# --- LangGraph ---------------------------------------------------------------
+# Local state written by `langgraph dev` / Studio.
+.langgraph_api/
+.langgraph/
+
+# --- Node (tests/test_markdown.mjs) ------------------------------------------
+node_modules/
+npm-debug.log*
+
+# --- Editors and OS ----------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# --- Claude Code -------------------------------------------------------------
+# Personal permissions/overrides; a shared .claude/settings.json still commits.
+.claude/settings.local.json
