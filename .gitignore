@@ -20,6 +20,14 @@ htmlcov/
 venv/
 env/
 
+# --- Search client audit store -----------------------------------------------
+# SqliteAuditStore writes here by default (SearchConfig.audit_db_path). The
+# audit trail is a medico-legal record and must never be committed to source
+# control; in production it belongs in a managed database, not a repo file.
+curie_search_audit.db
+*.db-journal
+*.db-wal
+
 # --- LangGraph ---------------------------------------------------------------
 # Local state written by `langgraph dev` / Studio.
 .langgraph_api/
